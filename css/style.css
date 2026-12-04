@@ -235,8 +235,13 @@ footer .wrap{display:block}.ft{display:flex;justify-content:space-between;align-
 .n-img,.r-img,.i-img,.n-th,.ed-hero img,.ed-side img,.ed-tile img{object-fit:contain}
 
 
-.reader figure.cover{margin:18px 0;display:grid;place-items:center;overflow:hidden;border-radius:14px;background:#f2e8db}
-.reader figure.cover img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;margin:0}
+.reader{--reader-inset:0px;max-width:740px}
+.rd-investigations{--reader-inset:clamp(12px,3vw,28px)}
+.rd-investigations .rh{padding-inline:var(--reader-inset)}
+.reader .rh h2{text-align:center}
+.reader > :is(p,h3,blockquote,figure){max-width:none;margin-inline:var(--reader-inset)}
+.reader figure.cover{margin:18px 0;overflow:hidden;border-radius:14px}
+.reader figure.cover img{display:block;width:100%;height:auto;margin:0}
 .a-row:has(.a-img){display:grid;grid-template-columns:minmax(120px,1fr) 2fr;align-items:start;gap:20px}
 .a-img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;border-radius:12px;background:#f2e8db}
 .ed-tile img{background:#f2e8db}
