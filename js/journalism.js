@@ -1,6 +1,6 @@
 // ---- Journalism: four editorial templates + reader pages
 (()=>{const meta=a=>[a.author,a.date,a.source].filter(Boolean).map(esc).join("، "),mins=a=>Math.max(1,Math.round(JSON.stringify(a.body||(a.body||[]).find(x=>typeof x==="string")||""||"").split(/\s+/).length/180)),
-im=(a,c)=>a.img?`<img class="${c}" src="${esc(a.img)}" alt="${esc("")}" loading="lazy">`:"",lk=a=>`<a href="#journalism/${esc(a.id)}">${esc(a.title)}</a>`,nm=a=>a.img?"":" noimg";
+im=(a,c)=>a.img?`<img class="${c}" src="${esc(a.img)}" alt="${esc(a.alt||"")}" loading="lazy">`:"",lk=a=>`<a href="#journalism/${esc(a.id)}">${esc(a.title)}</a>`,nm=a=>a.img?"":" noimg";
 const T={
 news:L=>{const[l,...r]=L;return`<article class="n-lead${nm(l)}">${im(l,"n-img")}<div><h3>${lk(l)}</h3><p>${esc(l.summary)}</p><span class="st">${meta(l)}</span></div></article>`+(r.length?`<div class="n-list">${r.map(a=>`<article class="n-row${nm(a)}">${im(a,"n-th")}<div><h3>${lk(a)}</h3><span class="st">${meta(a)}</span></div></article>`).join("")}</div>`:"")},
 reports:L=>L.map(a=>`<article class="r-card${nm(a)}">${im(a,"r-img")}<div><span class="st">${meta(a)}</span><h3>${lk(a)}</h3><p>${esc((a.body||[]).find(x=>typeof x==="string")||"")}</p><a class="more" href="#journalism/${esc(a.id)}">اقرأ التقرير</a></div></article>`).join(""),
@@ -40,5 +40,5 @@ window.jRead=function(id){const a=ARTICLES.find(z=>z.id==id);if(!a)return false;
 const src=a.url?`<a href="${esc(a.url)}" target="_blank" rel="noopener" style="text-decoration:underline">${esc(a.source||"المصدر الأصلي")}</a>`:esc(a.source||"");
 const m=[a.author&&esc(a.author),a.date&&esc(a.date),src&&"المصدر: "+src,""].filter(Boolean).join("، ");
 const ss=a.sources&&a.sources.length?`<aside class="srcs"><h3>المصادر</h3><ul>${a.sources.map(s=>`<li>${s.url?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.t)}</a>`:esc(s.t)}</li>`).join("")}</ul></aside>`:"";
-$("#jread").innerHTML=`<article class="reader rd-${a.type}"><button class="back" data-go="#journalism/${a.type}">العودة إلى ${lb}</button><header class="rh"><span class="pill">${lb}</span><h2 style="margin-top:10px">${esc(a.title)}</h2>${a.deck?`<p class="reader-deck">${esc(a.deck)}</p>`:""}${a.img?`<figure class="cover"><img src="${esc(a.img)}" alt=""></figure>`:""}<div class="meta">${m}</div></header>${(a.body||[]).map(blk).join("")}${ss}${relatedArticles(id)}</article>`;return true};
+$("#jread").innerHTML=`<article class="reader rd-${a.type}"><button class="back" data-go="#journalism/${a.type}">العودة إلى ${lb}</button><header class="rh"><span class="pill">${lb}</span><h2 style="margin-top:10px">${esc(a.title)}</h2>${a.deck?`<p class="reader-deck">${esc(a.deck)}</p>`:""}${a.img?`<figure class="cover"><img src="${esc(a.img)}" alt="${esc(a.alt||"")}"></figure>`:""}<div class="meta">${m}</div></header>${(a.body||[]).map(blk).join("")}${ss}${relatedArticles(id)}</article>`;return true};
 })();
