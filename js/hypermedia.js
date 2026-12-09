@@ -10,7 +10,7 @@ const links={
 'news-ajeer-tourism':[['أعلنت وزارة السياحة السعودية',0]],
 'report-mohammed-saleh':[['برنامج "كفو"',0],['صحيفة "عاجل"',1],['صحيفة "البلاد"',2],['صحيفة "صدى"',3]],
 'investigation-rehab':[['منظمة الصحة العالمية',0],['de Amorim',1],['Gilanyi',2],['Withers',3],['Clemens Ley وPeter Putz',4],['جامعة الملك سعود',5]],
-'article-deaf-child-trust':[['لغة الإشارة','#episodes/4']],
+'article-deaf-child-trust':[['لغة الإشارة','#episodes/2']],
 'article-shared-safety':[['ثقافة الوقاية','#journalism/investigation-fires/part-43']],
 'article-seasonal-income-experience':[['الوظائف الموسمية','#journalism/news-ajeer-tourism']],
 'report-seasonal':[['فرص عمل مؤقتة','#journalism/news-ajeer-tourism']]

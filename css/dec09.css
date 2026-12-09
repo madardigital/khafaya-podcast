@@ -24,3 +24,12 @@
 .jp-articles .a-by{display:block;margin-top:8px}
 @media(max-width:700px){.jp-news .n-list{grid-template-columns:1fr}.jp-news .n-row{grid-template-columns:100px 1fr;padding:16px;gap:16px}.jp-news .n-th{width:100px;height:90px}.jp-news .n-row h3{font-size:17px}}
 @media(max-width:380px){.jp-news .n-row{grid-template-columns:1fr}.jp-news .n-th{width:100%;height:auto;aspect-ratio:16/9}}
+
+/* Full-width masthead and accessible platform icons. */
+.nav .wrap{width:100%;max-width:none;padding-inline:clamp(16px,2.2vw,40px);gap:clamp(18px,2.4vw,38px);height:88px}
+.nav .brand img{height:66px}.nav .brand span{font-size:28px}
+.nav .links{flex:1;min-width:0;justify-content:space-between;gap:clamp(4px,.6vw,12px)}
+.nav .links a{flex:1;text-align:center;white-space:nowrap;font-size:clamp(16px,1.25vw,21px);font-weight:600;padding:12px 8px}
+.social-links a{width:52px;height:52px;padding:0;justify-content:center;border-radius:50%}.social-links svg{width:25px;height:25px}
+@media(min-width:901px) and (max-width:1100px){.nav .wrap{gap:16px;padding-inline:16px}.nav .brand{gap:8px}.nav .brand span{font-size:24px}.nav .brand img{height:58px}.nav .links a{font-size:15px;padding-inline:6px}}
+@media(max-width:900px){.nav .wrap{height:72px;gap:12px;padding-inline:18px}.nav .brand img{height:54px}.nav .brand span{font-size:24px}.nav .links{inset:72px 0 auto 0;padding:14px 18px 20px;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}.nav .links.open{display:grid}.nav .links a{font-size:17px!important;padding:12px 10px;text-align:center}.social-links a{width:48px;height:48px}}
