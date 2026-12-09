@@ -9,7 +9,7 @@
     const title = `<h3>${esc(article.title)}</h3>`;
     const content = className === 'ed-tile'
       ? `<div><small>${label}</small>${title}${article.author ? `<small>${esc(article.author)}</small>` : ''}</div>`
-      : `<span class="ed-shade"></span><div class="ed-copy"><span class="ed-tag">${label}</span>${title}</div>`;
+      : `<span class="ed-shade"></span><div class="ed-copy"><span class="ed-tag">${label}</span>${title}${article.author ? `<small class="ed-byline">${esc(article.author)}</small>` : ''}</div>`;
     return `<a class="${className}" href="#journalism/${esc(article.id)}">${image}${content}</a>`;
   }
 

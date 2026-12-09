@@ -16,3 +16,9 @@ https://www.talemia.sa/storage/news/frontimage/134.jpg
 Nic Rosenau / Unsplash: close-up hands communicating in sign language. No clinical session or specific child is depicted.
 https://unsplash.com/photos/two-hands-holding-each-other-with-bracelets-on-them-85UvN7XT_CA
 https://unsplash.com/license
+
+## December 9 update
+- news-lawyers-updated.jpg and news-red-crescent-agreement.jpg: user-supplied original images.
+- news-ajeer-tourism.webp: Saudi Ministry of Tourism, https://mt.gov.sa/ar/media-center/news/ministry-of-tourism-ajeer-platform-empowers-tourism-sector-with-temporary-staffing-solutions
+- Civil Defense news and safety opinion use the existing firefighting photo in this project, as a general subject image.
+- khafaya-intro.mp4: user-supplied introduction, compressed for web delivery without changing its duration.
