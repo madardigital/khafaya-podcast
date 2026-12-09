@@ -10,16 +10,17 @@ document.addEventListener("click",e=>{const g=e.target.closest("[data-go]");if(g
 $("#bg").onclick=()=>{const open=$("#lk").classList.toggle("open");$("#bg").setAttribute("aria-expanded",String(open))};
 addEventListener("keydown",e=>{if(e.key==="Escape"){$("#lk").classList.remove("open");$("#bg").setAttribute("aria-expanded","false")}});
 let io;function watch(){io&&io.disconnect();io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("v");io.unobserve(x.target)}}),{threshold:.08});$$("section.on .rv").forEach(n=>io.observe(n))}
-function route(){document.documentElement.removeAttribute('data-r');const [r0,p]=(location.hash.slice(1)||"home").split("/");const r=ROUTES.some(x=>x[0]===r0)?r0:"home";
+function route(){document.documentElement.removeAttribute('data-r');const [r0,p,part]=(location.hash.slice(1)||"home").split("/");const r=ROUTES.some(x=>x[0]===r0)?r0:"home";
 $$("section[data-r]").forEach(s=>s.classList.toggle("on",s.dataset.r===r));
 $("#lk").classList.remove("open");$("#bg").setAttribute("aria-expanded","false");
 if(r==="episodes"){studio(p);$("#epdet").hidden=false}
-if(r==="journalism"){const isC=JT.some(t=>t[0]===p);if(isC)cat=p;const ok=p&&!isC&&jRead(p);$("#jread").hidden=!ok;$("#jlist").hidden=!!ok;if(!ok)drawJ();else cat=ARTICLES.find(a=>a.id===p).type}
+if(r==="journalism"){const isC=JT.some(t=>t[0]===p);if(isC)cat=p;const ok=p&&!isC&&(p===activeArticleId||jRead(p));$("#jread").hidden=!ok;$("#jlist").hidden=!!ok;if(!ok)drawJ();else cat=ARTICLES.find(a=>a.id===p).type}
 const path=r==="journalism"?`journalism/${cat}`:r;
 $$("[data-path]").forEach(a=>{const on=a.dataset.path===path;a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
 const readerId=r==="journalism"&&!$("#jread").hidden?p:null,opened=readerId&&readerId!==activeArticleId;activeArticleId=readerId;
 const stay=(r==="episodes"||r==="journalism")&&window.__r===r;if(!stay||opened)scrollTo({top:0,behavior:"instant"});
 if(window.__r&&(!stay||opened)){const h=opened?$("#jread .rh h2"):$("section.on h1,section.on h2");if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}
+if(readerId&&part){requestAnimationFrame(()=>{const target=document.getElementById(part);if(target){target.scrollIntoView({behavior:"instant",block:"start"});target.focus({preventScroll:true})}})}
 window.__r=r;if(r!=="episodes")document.title=(r==="journalism"?(JT.find(t=>t[0]===cat)||[])[1]:ROUTES.find(x=>x[0]===r)[1])+" | خفايا";watch();
 if(r!=="home")$("#introVideo").pause();
 }

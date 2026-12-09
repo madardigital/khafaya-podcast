@@ -1,0 +1,13 @@
+.context-link{color:var(--wine,#741f38);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;font-weight:600}
+.context-link:hover,.context-link:focus-visible{background:#f0dfd7;text-decoration-thickness:2px}
+.story-index{margin:24px 0;padding:20px;border-block:1px solid #dbc9bf;background:#fbf7f2}
+.story-index h3{font-size:18px;margin:0 0 12px}.story-index>div{display:flex;flex-wrap:wrap;gap:8px}
+.story-index a{padding:7px 12px;border:1px solid #d8c3b8;border-radius:20px;font-size:14px;color:#69253a;line-height:1.7}
+.story-index a:hover{background:#eddfd6}.article-prose h3,.srcs{scroll-margin-top:120px}
+.story-graphic{margin:28px 0;padding:28px;background:#f4ece3;border:1px solid #d9c3b4;border-radius:20px;color:#4e2930}
+.graphic-kicker{font-size:12px;letter-spacing:.03em;color:#7a4c47}.story-graphic h3{font-size:26px;line-height:1.6;margin:8px 0}.story-graphic>p{line-height:1.9;margin:0 0 22px}
+.graphic-path{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}.graphic-path details{background:#fffaf5;border:1px solid #dfcfc1;border-radius:14px;overflow:hidden}
+.graphic-path summary{display:flex;gap:12px;align-items:center;cursor:pointer;padding:18px;list-style:none}.graphic-path summary::-webkit-details-marker{display:none}.graphic-path summary:after{content:'+';margin-inline-start:auto;font-size:23px}.graphic-path details[open] summary:after{content:'−'}
+.path-number{display:grid;place-items:center;flex:none;width:36px;height:36px;background:#762b40;color:white;border-radius:50%;font-family:inherit}.graphic-path small{display:block;color:#89614f;font-size:12px}.graphic-path strong{display:block;font-size:18px}.path-detail{padding:0 20px 20px}.path-detail p{font-size:15px;line-height:1.9;margin:0 0 14px}.path-detail a{font-size:14px;text-decoration:underline;text-underline-offset:4px;font-weight:600}.story-graphic .graphic-caption{font-size:12px;color:#795d54;margin:20px 0 0}
+.story-index a:focus-visible,.graphic-path summary:focus-visible{outline:3px solid #843d50;outline-offset:3px}
+@media(max-width:600px){.story-graphic{padding:19px 15px}.story-graphic h3{font-size:23px}.graphic-path{grid-template-columns:1fr}.story-index{padding:16px 12px}.story-index a{font-size:13px}}
