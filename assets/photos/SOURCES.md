@@ -22,3 +22,12 @@ https://unsplash.com/license
 - news-ajeer-tourism.webp: Saudi Ministry of Tourism, https://mt.gov.sa/ar/media-center/news/ministry-of-tourism-ajeer-platform-empowers-tourism-sector-with-temporary-staffing-solutions
 - Civil Defense news and safety opinion use the existing firefighting photo in this project, as a general subject image.
 - khafaya-intro.mp4: user-supplied introduction, compressed for web delivery without changing its duration.
+
+## Editorial update
+- harbi.jpeg — original image stream, page 1 of the supplied air traffic control report.
+- volunteers.webp — illustrative volunteer activity, not the Saudi event. https://images.unsplash.com/photo-1593113598332-cd288d649433
+- work.webp — illustrative customer service scene. https://images.unsplash.com/photo-1556740738-b6a63e27c4df
+- qurayyat.webp — Okaz, https://www.okaz.com.sa/local/na/1594344
+- makkah.webp — Makkah News, https://www.makkahnews.sa/5197954.html
+- Four media/*-cover.jpg files — approved original episode artwork from the project team.
+- waiting.webp — illustrative waiting room. https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d
